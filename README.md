@@ -1,3 +1,13 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Petr Gromov — CTO. Rock formed under pressure." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/aiplat-core/"><img src="https://img.shields.io/pypi/v/aiplat-core?label=aiplat-core&logo=pypi&logoColor=white" alt="PyPI"></a>
+  <img src="https://github.com/skarncore/aiplat/actions/workflows/ci.yml/badge.svg" alt="aiplat CI">
+  <img src="https://github.com/skarncore/kinorio/actions/workflows/ci.yml/badge.svg" alt="kinorio CI">
+</p>
+
 # Petr Gromov
 
 CTO. Rock formed under pressure.
