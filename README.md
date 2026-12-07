@@ -28,7 +28,7 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
       <b><a href="https://github.com/skarncore/kinorio">kinorio</a></b> — CinePick: self-hosted movie picker for Jellyfin, Radarr, Sonarr and Prowlarr.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/skarncore/aiplat"><img src="assets/projects/aiplat-card.svg" alt="aiplat" width="100%"></a><br>
+      <a href="https://github.com/skarncore/aiplat"><img src="assets/projects/aiplat-hero.svg" alt="aiplat" width="100%"></a><br>
       <b><a href="https://github.com/skarncore/aiplat">aiplat</a></b> — local AI platform for coding agents: code graph, memory, tasks, context pack. OpenCode integration.
     </td>
   </tr>
