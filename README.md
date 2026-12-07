@@ -19,6 +19,16 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
 - Co-op, not solo
 - Husband, father of one
 
+## Now
+
+- **kinorio** — self-hosted movie picker for Jellyfin, Radarr, Sonarr and Prowlarr.
+- **aiplat** — local AI platform for coding agents: code graph, memory, tasks.
+- **music-atlas** — music library project, built in the open.
+
+## Stack
+
+Python · FastAPI · React / TypeScript · Java / Android TV · SQLite / Postgres · Docker · AI agents / MCP
+
 ## Projects
 
 <table>
@@ -43,3 +53,7 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
     </td>
   </tr>
 </table>
+
+## Contact
+
+[Telegram](https://t.me/skarncore) · [PyPI](https://pypi.org/project/aiplat-core/) · [npm](https://www.npmjs.com/package/skarncore)
