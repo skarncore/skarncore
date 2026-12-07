@@ -28,7 +28,7 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
       <b><a href="https://github.com/skarncore/kinorio">kinorio</a></b> — CinePick: self-hosted movie picker for Jellyfin, Radarr, Sonarr and Prowlarr.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/skarncore/aiplat"><img src="assets/projects/aiplat.svg" alt="aiplat" width="100%"></a><br>
+      <a href="https://github.com/skarncore/aiplat"><img src="assets/projects/aiplat-card.svg" alt="aiplat" width="100%"></a><br>
       <b><a href="https://github.com/skarncore/aiplat">aiplat</a></b> — local AI platform for coding agents: code graph, memory, tasks, context pack. OpenCode integration.
     </td>
   </tr>
@@ -38,7 +38,7 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
       <b><a href="https://github.com/skarncore/music-atlas">music-atlas</a></b> — music library project: specs, decision registers, UI/UX brief, FastAPI starter and React/TS UI foundation.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/skarncore/opencode-media-audit-kit"><img src="assets/projects/opencode-media-audit-kit.png" alt="opencode media audit kit" width="100%"></a><br>
+      <a href="https://github.com/skarncore/opencode-media-audit-kit"><img src="assets/projects/audit-kit-card.png" alt="opencode media audit kit" width="100%"></a><br>
       <b><a href="https://github.com/skarncore/opencode-media-audit-kit">opencode-media-audit-kit</a></b> — read-only audit kit for media apps: OpenCode orchestrator + 10 specialized subagents for Smart TV, WebView and 4K.
     </td>
   </tr>
