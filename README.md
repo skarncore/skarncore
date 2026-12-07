@@ -21,7 +21,25 @@ Skarn is a rock that only forms where two different worlds meet — that's the j
 
 ## Projects
 
-- [kinorio](https://github.com/skarncore/kinorio) — CinePick: self-hosted movie picker for Jellyfin, Radarr, Sonarr and Prowlarr.
-- [aiplat](https://github.com/skarncore/aiplat) — local AI platform for coding agents: code graph, memory, tasks, context pack. OpenCode integration.
-- [music-atlas](https://github.com/skarncore/music-atlas) — music library project: specs, decision registers, UI/UX brief, FastAPI starter and React/TS UI foundation.
-- [opencode-media-audit-kit](https://github.com/skarncore/opencode-media-audit-kit) — read-only audit kit for media apps: OpenCode orchestrator + 10 specialized subagents for Smart TV, WebView and 4K.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/skarncore/kinorio"><img src="assets/projects/kinorio.png" alt="kinorio — CinePick" width="100%"></a><br>
+      <b><a href="https://github.com/skarncore/kinorio">kinorio</a></b> — CinePick: self-hosted movie picker for Jellyfin, Radarr, Sonarr and Prowlarr.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/skarncore/aiplat"><img src="assets/projects/aiplat.png" alt="aiplat" width="100%"></a><br>
+      <b><a href="https://github.com/skarncore/aiplat">aiplat</a></b> — local AI platform for coding agents: code graph, memory, tasks, context pack. OpenCode integration.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/skarncore/music-atlas"><img src="assets/projects/music-atlas.png" alt="music-atlas" width="100%"></a><br>
+      <b><a href="https://github.com/skarncore/music-atlas">music-atlas</a></b> — music library project: specs, decision registers, UI/UX brief, FastAPI starter and React/TS UI foundation.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/skarncore/opencode-media-audit-kit"><img src="assets/projects/opencode-media-audit-kit.png" alt="opencode media audit kit" width="100%"></a><br>
+      <b><a href="https://github.com/skarncore/opencode-media-audit-kit">opencode-media-audit-kit</a></b> — read-only audit kit for media apps: OpenCode orchestrator + 10 specialized subagents for Smart TV, WebView and 4K.
+    </td>
+  </tr>
+</table>
